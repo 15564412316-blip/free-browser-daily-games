@@ -9,6 +9,7 @@ Every entry was opened and checked: free to play, no download, no account needed
 - [Rare-answer trivia (Krillion-style)](#rare-answer-trivia-krillion-style)
 - [Most-common-answer games (Noillirk / Crowdict-style)](#most-common-answer-games-noillirk--crowdict-style)
 - [GTA 6 fan games and tools](#gta-6-fan-games-and-tools)
+- [Daily puzzle, physics, and arcade challenges](#daily-puzzle-physics-and-arcade-challenges)
 - [Where to find more daily games](#where-to-find-more-daily-games)
 
 ## Rare-answer trivia (Krillion-style)
@@ -41,6 +42,17 @@ Unofficial fan-made browser games and tools.
 | [GTA Mapped – Where in Leonida?](https://gtamapped.com/guess) | Read clues and pin the location on a fan-made Leonida map. |
 | [GTA6dle](https://www.gta6dle.com/) | Daily GTA guessing game with character, map, quote and vehicle modes. |
 | [Vice Arcade (GTA 6 Mini Games)](https://gta6minigames.com/) | Original browser mini games: a 60-second neon street run, a map guessr and a daily car-silhouette puzzle. |
+
+## Daily puzzle, physics, and arcade challenges
+
+Browser games with a daily level, seeded daily run, or daily logic puzzle alongside standard modes.
+
+| Game | What it is |
+| --- | --- |
+| [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) | Physics bridge-building sim with a daily level, 60 railway levels, sandbox, stress colours, slow-motion break replays, and a level editor. |
+| [Clues By Sam](https://cluesbysam.com/) | Daily logic puzzle revealed at 00:00 NY time that increases in difficulty across the week; playable in the browser without an account. |
+| [Daily Akari](https://dailyakari.com/) | Daily Akari light-up logic puzzles playable in the browser with no download or account. |
+| [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) | Space survivor-like roguelite with a seeded daily run, endless mode, orbiting planet weapons, alignment beams, five epochs, and five bosses. |
 
 ## Where to find more daily games
 
