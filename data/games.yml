@@ -15,6 +15,9 @@ sections:
   - id: gta6
     title: "GTA 6 fan games and tools"
     intro: "Unofficial fan-made browser games and tools."
+  - id: daily-challenges
+    title: "Daily puzzle, physics, and arcade challenges"
+    intro: "Browser games with a daily level, seeded daily run, or daily logic puzzle alongside standard modes."
   - id: directories
     title: "Where to find more daily games"
     intro: "Directories that list many daily browser games."
@@ -80,6 +83,30 @@ games:
     ours: true
     added: "2026-11-19"
     desc: "Original browser mini games: a 60-second neon street run, a map guessr and a daily car-silhouette puzzle."
+  - name: "Bridge Stress Test"
+    url: "https://antgames.ai/play/bridge-stress-test/"
+    section: daily-challenges
+    ours: false
+    added: "2026-12-03"
+    desc: "Physics bridge-building sim with a daily level, 60 railway levels, sandbox, stress colours, slow-motion break replays, and a level editor."
+  - name: "Clues By Sam"
+    url: "https://cluesbysam.com/"
+    section: daily-challenges
+    ours: false
+    added: "2026-12-03"
+    desc: "Daily logic puzzle revealed at 00:00 NY time that increases in difficulty across the week; playable in the browser without an account."
+  - name: "Daily Akari"
+    url: "https://dailyakari.com/"
+    section: daily-challenges
+    ours: false
+    added: "2026-12-03"
+    desc: "Daily Akari light-up logic puzzles playable in the browser with no download or account."
+  - name: "Star Against the Dark"
+    url: "https://antgames.ai/play/star-against-the-dark/"
+    section: daily-challenges
+    ours: false
+    added: "2026-12-03"
+    desc: "Space survivor-like roguelite with a seeded daily run, endless mode, orbiting planet weapons, alignment beams, five epochs, and five bosses."
   - name: "Dailies Play"
     url: "https://dailiesplay.com/"
     section: directories
