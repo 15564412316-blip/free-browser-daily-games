@@ -9,6 +9,7 @@ Every entry was opened and checked: free to play, no download, no account needed
 - [Rare-answer trivia (Krillion-style)](#rare-answer-trivia-krillion-style)
 - [Most-common-answer games (Noillirk / Crowdict-style)](#most-common-answer-games-noillirk--crowdict-style)
 - [GTA 6 fan games and tools](#gta-6-fan-games-and-tools)
+- [Logic and deduction puzzles](#logic-and-deduction-puzzles)
 - [Where to find more daily games](#where-to-find-more-daily-games)
 
 ## Rare-answer trivia (Krillion-style)
@@ -42,6 +43,16 @@ Unofficial fan-made browser games and tools.
 | [GTA6dle](https://www.gta6dle.com/) | Daily GTA guessing game with character, map, quote and vehicle modes. |
 | [Vice Arcade (GTA 6 Mini Games)](https://gta6minigames.com/) | Original browser mini games: a 60-second neon street run, a map guessr and a daily car-silhouette puzzle. |
 
+## Logic and deduction puzzles
+
+Daily mysteries where the clues let you rule out inconsistent explanations.
+
+| Game | What it is |
+| --- | --- |
+| [Lie of Sight](https://lieofsight.com/case) | Work out which family member is lying about what they could see from their position in a room. |
+| [Murdle](https://murdle.com/) | Use a daily set of clues to deduce the suspect, weapon, and location in a murder mystery. |
+| [Schizle](https://schizle.org/) | Compare three clues with three witness reports and find the one report that cannot be true. |
+
 ## Where to find more daily games
 
 Directories that list many daily browser games.
@@ -57,4 +68,4 @@ Directories that list many daily browser games.
 ## Contributing
 Open a pull request adding one entry to `data/games.yml`: name, homepage link, one factual sentence. The game must be free, playable in a browser and must not require an account to start. Run `python scripts/build_readme.py` before committing.
 
-Last checked: 2026-11-20
+Last checked: 2026-12-03
