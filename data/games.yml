@@ -3,7 +3,7 @@
 # `ours` is an internal flag and is never shown in the README.
 # `last_checked` is the date of the latest full link check.
 
-last_checked: "2026-11-20"
+last_checked: "2026-12-03"
 
 sections:
   - id: rare-answer
@@ -15,6 +15,9 @@ sections:
   - id: gta6
     title: "GTA 6 fan games and tools"
     intro: "Unofficial fan-made browser games and tools."
+  - id: logic-deduction
+    title: "Logic and deduction puzzles"
+    intro: "Daily mysteries where the clues let you rule out inconsistent explanations."
   - id: directories
     title: "Where to find more daily games"
     intro: "Directories that list many daily browser games."
@@ -110,3 +113,21 @@ games:
     ours: false
     added: "2026-11-19"
     desc: "800+ free daily games by category."
+  - name: "Lie of Sight"
+    url: "https://lieofsight.com/case"
+    section: logic-deduction
+    ours: false
+    added: "2026-12-03"
+    desc: "Work out which family member is lying about what they could see from their position in a room."
+  - name: "Murdle"
+    url: "https://murdle.com/"
+    section: logic-deduction
+    ours: false
+    added: "2026-12-03"
+    desc: "Use a daily set of clues to deduce the suspect, weapon, and location in a murder mystery."
+  - name: "Schizle"
+    url: "https://schizle.org/"
+    section: logic-deduction
+    ours: false
+    added: "2026-12-03"
+    desc: "Compare three clues with three witness reports and find the one report that cannot be true."
