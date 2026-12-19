@@ -9,6 +9,7 @@ Every entry was opened and checked: free to play, no download, no account needed
 - [Rare-answer trivia (Krillion-style)](#rare-answer-trivia-krillion-style)
 - [Most-common-answer games (Noillirk / Crowdict-style)](#most-common-answer-games-noillirk--crowdict-style)
 - [GTA 6 fan games and tools](#gta-6-fan-games-and-tools)
+- [Higher-or-lower and estimation games](#higher-or-lower-and-estimation-games)
 - [Where to find more daily games](#where-to-find-more-daily-games)
 
 ## Rare-answer trivia (Krillion-style)
@@ -41,6 +42,16 @@ Unofficial fan-made browser games and tools.
 | [GTA Mapped – Where in Leonida?](https://gtamapped.com/guess) | Read clues and pin the location on a fan-made Leonida map. |
 | [GTA6dle](https://www.gta6dle.com/) | Daily GTA guessing game with character, map, quote and vehicle modes. |
 | [Vice Arcade (GTA 6 Mini Games)](https://gta6minigames.com/) | Original browser mini games: a 60-second neon street run, a map guessr and a daily car-silhouette puzzle. |
+
+## Higher-or-lower and estimation games
+
+Compare two real-world numbers, sizes, or servings and guess which is higher.
+
+| Game | What it is |
+| --- | --- |
+| [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) | Daily 5-round browser game comparing caffeine in matcha, Japanese teas, bottled drinks, and coffee using MAFF and USDA data. |
+| [Magnitudle](https://magnitudle.com/) | Daily size, weight, and number estimation puzzles playable in the browser with a free archive. |
+| [The Higher Lower Game](https://www.higherlowergame.com/) | Guess which topic gets more monthly Google searches in an endless higher-or-lower browser game. |
 
 ## Where to find more daily games
 

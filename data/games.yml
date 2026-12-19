@@ -15,6 +15,9 @@ sections:
   - id: gta6
     title: "GTA 6 fan games and tools"
     intro: "Unofficial fan-made browser games and tools."
+  - id: higher-or-lower
+    title: "Higher-or-lower and estimation games"
+    intro: "Compare two real-world numbers, sizes, or servings and guess which is higher."
   - id: directories
     title: "Where to find more daily games"
     intro: "Directories that list many daily browser games."
@@ -110,3 +113,21 @@ games:
     ours: false
     added: "2026-11-19"
     desc: "800+ free daily games by category."
+  - name: "The Higher Lower Game"
+    url: "https://www.higherlowergame.com/"
+    section: higher-or-lower
+    ours: false
+    added: "2026-12-19"
+    desc: "Guess which topic gets more monthly Google searches in an endless higher-or-lower browser game."
+  - name: "Magnitudle"
+    url: "https://magnitudle.com/"
+    section: higher-or-lower
+    ours: false
+    added: "2026-12-19"
+    desc: "Daily size, weight, and number estimation puzzles playable in the browser with a free archive."
+  - name: "Daily Caffeine Higher or Lower"
+    url: "https://www.prefecturestea.com/daily-caffeine-quiz"
+    section: higher-or-lower
+    ours: false
+    added: "2026-12-19"
+    desc: "Daily 5-round browser game comparing caffeine in matcha, Japanese teas, bottled drinks, and coffee using MAFF and USDA data."
