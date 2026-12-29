@@ -50,6 +50,7 @@ Directories that list many daily browser games.
 | --- | --- |
 | [Dailies Play](https://dailiesplay.com/) | Directory of daily browser games with rules, reset times and spoiler-free dated answer pages; free, no account. |
 | [Dle Hunt](https://dlehunt.com/) | Directory of daily puzzle games with ratings. |
+| [Games Like Krillion](https://gameslikekrillion.me/) | Hub of free rare-answer trivia games; pick a title and play instantly with no account or download. |
 | [itch.io – daily tag](https://itch.io/games/tag-daily) | Indie games tagged "daily". |
 | [Listdle](https://listdle.com/) | Large list of daily games like Wordle, by category. |
 | [The Dles](https://dles.aukspot.com/) | 800+ free daily games by category. |

@@ -110,3 +110,9 @@ games:
     ours: false
     added: "2026-11-19"
     desc: "800+ free daily games by category."
+  - name: "Games Like Krillion"
+    url: "https://gameslikekrillion.me/"
+    section: directories
+    ours: false
+    added: "2026-12-29"
+    desc: "Hub of free rare-answer trivia games; pick a title and play instantly with no account or download."
